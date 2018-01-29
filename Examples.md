@@ -58,7 +58,7 @@ func main() {
 ```
 
 ### Get dependencies
-In order to build your code you'll need to pull down at least `shim` and `lambda` as they are external packages. The quasi-official dependency manager is [`dep`](https://github.com/golang/dep). Install it if you haven't already and then run the following command
+In order to build your code you'll need to pull down at least `shim` and `lambda` as they are external packages. The quasi-official dependency manager for Go is [`dep`](https://github.com/golang/dep). Install it if you haven't already and then run the following command:
 
 ```sh
 dep init
