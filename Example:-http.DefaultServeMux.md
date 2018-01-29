@@ -1,6 +1,5 @@
+Go's standard library provides a solid implementation of a router out of the box and `shim` interacts with it pretty naturally.
 
-## Router Examples
-### `http.DefaultServeMux`
 ```go
 package main
 
