@@ -30,6 +30,8 @@ Resources:
 ```
 
 ### Go
+We're going to write a quick "Hello, World" style app with two routes. Feel free to substitute in your own implementation here. Save this file to `main.go`
+
 ```main.go
 package main
 
@@ -55,20 +57,22 @@ func main() {
 }
 ```
 
-Gather up your dependencies with `dep` by running:
+### Get dependencies
+In order to build your code you'll need to pull down at least `shim` and `lambda` as they are external packages. The quasi-official dependency manager is [`dep`](https://github.com/golang/dep). Install it if you haven't already and then run the following command
 
 ```sh
 dep init
 ```
 
-Then build a Linux version of this app
+### Build your application for Linux
+Sam local runs your application in a Docker container so you'll need to build your app for Linux. That's easy enough in later version of Go.
 
 ```sh
 GOOS=linux go build -o main
 ```
 
 ### Running Sam Local
-Start up sam local:
+If you haven't done so already [follow the installation instructions in the Sam Local repo](https://github.com/awslabs/aws-sam-local#installation). After you've done that you can start up your API by running the following from the command line:
 
 ```sh
 sam local start-api
@@ -79,6 +83,14 @@ Now you can `curl` your API!
 ```
 curl http://localhost:3000/
 ```
+
+or
+
+```
+curl http://localhost:3000/api
+```
+
+Congrats! Now you can sanity check your application locally. Happy Coding :-)
 
 ## Router Examples
 ### `http.DefaultServeMux`
